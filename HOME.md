@@ -10,4 +10,4 @@ Wiki-style documentation for **Cinema (Fixed Edition)**.
 | [Video services](video-services.md) | Supported video / stream providers |
 | [Development](development.md) | Code layout, modules, and contribution tips |
 
-For high-level project information, see the root [README](../README.md).
+For high-level project information, see the root [Page](../HOME.md).

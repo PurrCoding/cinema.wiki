@@ -6,7 +6,7 @@
 - Supporting **HTML/JS** for in-theater playback (loaded via `cinema_url`)
 - Module loader under `gamemode/modules/` with standard `sh_` / `sv_` / `cl_` prefixes
 
-Authoritative contribution rules for humans and automation: [AGENTS.md](../AGENTS).
+Authoritative contribution rules for humans and automation: [AGENTS.md](https://github.com/PurrCoding/cinema/blob/master/AGENTS.md).
 
 ## Module overview
 
@@ -33,7 +33,7 @@ Shared init paths: `gamemode/shared.lua`, `sh_load.lua`, `cl_init.lua`, `init.lu
 
 ## Theater renting integration
 
-Rent extends `theater.THEATER` on the server (`RequestOwner` disabled for automatic ownership; ownership comes from paid rent). Client UI lives in scoreboard + `rent` VGUI. See [Theater renting](theater-renting.md).
+Rent extends `theater.THEATER` on the server (`RequestOwner` disabled for automatic ownership; ownership comes from paid rent). Client UI lives in scoreboard + `rent` VGUI. See [Theater renting](theater-renting).
 
 ## i18n
 

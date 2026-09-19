@@ -1,5 +1,3 @@
-# Documentation
-
 | Guide | Description |
 |-------|-------------|
 | [Installation](installation) | Installing the gamemode on a server or client |

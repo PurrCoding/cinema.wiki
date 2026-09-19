@@ -6,7 +6,7 @@
 - Supporting **HTML/JS** for in-theater playback (loaded via `cinema_url`)
 - Module loader under `gamemode/modules/` with standard `sh_` / `sv_` / `cl_` prefixes
 
-Authoritative contribution rules for humans and automation: [AGENTS.md](../AGENTS.md).
+Authoritative contribution rules for humans and automation: [AGENTS.md](../AGENTS).
 
 ## Module overview
 

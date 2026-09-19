@@ -19,7 +19,7 @@ Most options are **ConVars**. Archive flags mean they persist in `server.cfg` / 
 
 ### Theater renting
 
-See [Theater renting](theater-renting.md) for the full `cinema_rent_*` list.
+See [Theater renting](theater-renting) for the full `cinema_rent_*` list.
 
 ## Client
 

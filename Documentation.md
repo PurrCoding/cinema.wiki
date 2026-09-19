@@ -1,7 +1,5 @@
 # Documentation
 
-Wiki-style documentation for **Cinema (Fixed Edition)**.
-
 | Guide | Description |
 |-------|-------------|
 | [Installation](installation.md) | Installing the gamemode on a server or client |

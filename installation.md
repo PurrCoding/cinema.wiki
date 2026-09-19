@@ -26,7 +26,7 @@
 
 Subscribe to the [Workshop addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2419005587). For dedicated servers, add the Workshop ID to your server collection / `workshopid` as usual.
 
-> **Note:** Workshop builds may lag behind this Git repository. Prefer Git for development and for the newest features (e.g. theater renting) until they are published to Workshop.
+> **Note:** Workshop builds may lag behind this Git repository. Prefer Git for development and for the newest features until they are published to Workshop.
 
 ## Currency (renting)
 

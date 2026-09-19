@@ -30,7 +30,7 @@ Subscribe to the [Workshop addon](https://steamcommunity.com/sharedfiles/filedet
 
 ## Currency (renting)
 
-If you use the [theater renting system](theater-renting.md), install a supported point system on the server:
+If you use the [theater renting system](theater-renting), install a supported point system on the server:
 
 - PointShop 1, or  
 - PointShop 2  

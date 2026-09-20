@@ -64,9 +64,8 @@ cinema_rent_prevent_unrented 0
 
 - **Ownership** is stored by SteamID; leaving the theater does not end the rent.  
 - **Refunds** use remaining time (rounded up to whole minutes for partial minutes).  
-- **Pending refunds** apply when an offline owner reconnects.  
-- UI updates when rent ends: owner controls hide and **Rent Theater** returns in the queue panel.  
-- Translations for rent strings ship in English and German; other locales fall back to English for newer keys.
+- **Pending refunds** apply when an offline owner reconnects.
+- UI updates when rent ends: owner controls hide and **Rent Theater** returns in the queue panel. 
 
 ## Module layout
 

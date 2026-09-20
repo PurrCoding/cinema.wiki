@@ -25,11 +25,11 @@ Shared init paths: `gamemode/shared.lua`, `sh_load.lua`, `cl_init.lua`, `init.lu
 
 ## Conventions
 
-- **Tabs** for indentation; no trailing whitespace  
-- Strict **CLIENT / SERVER / SHARED** separation  
-- Prefer extending theater/rent APIs over monkey-patching core GMod functions  
-- Network explicitly; avoid large unstructured tables when a fixed layout works  
-- Clean up hooks, timers, and net receivers  
+- **Tabs** for indentation; no trailing whitespace
+- Strict **CLIENT / SERVER / SHARED** separation
+- Prefer extending theater/rent APIs over monkey-patching core GMod functions
+- Network explicitly; avoid large unstructured tables when a fixed layout works
+- Clean up hooks, timers, and net receivers
 
 ## Theater renting integration
 
@@ -37,11 +37,11 @@ Rent extends `theater.THEATER` on the server (`RequestOwner` disabled for automa
 
 ## i18n
 
-Locale files: `cinema_modded/gamemode/i18n/languages/*.lua`.  
+Locale files: `cinema_modded/gamemode/i18n/languages/*.lua`.
 Missing keys fall back to English. Rent-related keys use the `Rent_` prefix.
 
 ## Useful links
 
-- [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/)  
-- [garrysmod-issues](https://github.com/Facepunch/garrysmod-issues)  
+- [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/)
+- [garrysmod-issues](https://github.com/Facepunch/garrysmod-issues)
 - [GMod CEF Codec Fix](https://github.com/solsticegamestudios/GModCEFCodecFix)

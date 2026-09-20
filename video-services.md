@@ -30,9 +30,9 @@ Availability depends on the host’s embed policy, CEF codecs, and network acces
 
 ## Adding or maintaining a service
 
-1. Follow the patterns in `sh_base.lua` and an existing provider (e.g. `sh_youtube.lua`).  
-2. Register matchers for the domains you support.  
-3. Return stable metadata (title, duration, and any IDs needed for the HTML player).  
+1. Follow the patterns in `sh_base.lua` and an existing provider (e.g. `sh_youtube.lua`).
+2. Register matchers for the domains you support.
+3. Return stable metadata (title, duration, and any IDs needed for the HTML player).
 4. Test on both public and private theaters; respect `cinema_video_duration_max` for public rooms.
 
 Keep CLIENT / SERVER responsibilities clear: metadata fetch may run where the service design expects it; do not assume server HTTP always works for every site.

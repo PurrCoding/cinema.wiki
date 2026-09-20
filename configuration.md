@@ -40,11 +40,11 @@ Many of these are also exposed in the **scoreboard → Settings** panel.
 
 `cinema_modded.txt` registers menu checkboxes for:
 
-- Spawn with popcorn  
-- Enable Sandbox (experimental)  
-- Allow 3D voice  
-- Allow voice in theater  
-- Allow reset when empty  
+- Spawn with popcorn
+- Enable Sandbox (experimental)
+- Allow 3D voice
+- Allow voice in theater
+- Allow reset when empty
 
 ## Maps
 

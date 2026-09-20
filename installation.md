@@ -10,16 +10,16 @@
 
 1. Download or clone the repository.
 2. Copy the **`cinema_modded`** directory into:
-   ```
-   garrysmod/gamemodes/cinema_modded
-   ```
+	```
+	garrysmod/gamemodes/cinema_modded
+	```
 3. Restart the game or server.
 4. Set the gamemode:
-   - **Listen / menu:** select *Cinema (Fixed Edition)* in the gamemode list  
-   - **Dedicated server:** in `server.cfg` or launch options:
-     ```
-     gamemode cinema_modded
-     ```
+	- **Listen / menu:** select *Cinema (Fixed Edition)* in the gamemode list
+	- **Dedicated server:** in `server.cfg` or launch options:
+	  ```
+	  gamemode cinema_modded
+	  ```
 5. Start a supported map.
 
 ## From the Steam Workshop
@@ -32,13 +32,13 @@ Subscribe to the [Workshop addon](https://steamcommunity.com/sharedfiles/filedet
 
 If you use the [theater renting system](theater-renting), install a supported point system on the server:
 
-- PointShop 1, or  
-- PointShop 2  
+- PointShop 1, or
+- PointShop 2
 
 The rent module auto-detects a provider unless you force one with `cinema_rent_currency`.
 
 ## Verify
 
-1. Join a private theater area on a supported map.  
-2. Open the scoreboard queue panel — video request and (if configured) **Rent Theater** should be available.  
+1. Join a private theater area on a supported map.
+2. Open the scoreboard queue panel — video request and (if configured) **Rent Theater** should be available.
 3. Request a short YouTube (or other service) URL and confirm playback.

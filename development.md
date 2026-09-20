@@ -40,16 +40,6 @@ Rent extends `theater.THEATER` on the server (`RequestOwner` disabled for automa
 Locale files: `cinema_modded/gamemode/i18n/languages/*.lua`.  
 Missing keys fall back to English. Rent-related keys use the `Rent_` prefix.
 
-## Testing checklist
-
-- [ ] Public theater request + voteskip  
-- [ ] Private theater without rent (if `cinema_rent_prevent_unrented` is `0`)  
-- [ ] Full rent lifecycle: rent → extend → refund  
-- [ ] Disconnect / reconnect while rented  
-- [ ] Admin cancel online and offline  
-- [ ] At least one non-YouTube service if you change providers  
-- [ ] No currency addon → rent blocked with announcement  
-
 ## Useful links
 
 - [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/)  

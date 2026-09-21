@@ -76,5 +76,5 @@ Missing keys fall back to English. Rent-related keys use the `Rent_` prefix.
 
 - [Garry's Mod Wiki](https://wiki.facepunch.com/gmod/)
 - [garrysmod-issues](https://github.com/Facepunch/garrysmod-issues)
-- [GMod CEF Codec Fix](https://github.com/solsticegamestudios/GModCEFCodecFix)
+- [GModPatchTool](https://github.com/solsticegamestudios/GModPatchTool)
 - [AGENTS.md](https://github.com/PurrCoding/cinema/blob/master/AGENTS.md) – coding standards for this repository

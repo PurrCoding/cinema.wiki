@@ -31,7 +31,7 @@ Each service implements URL matching and metadata extraction (title, duration, e
 Availability depends on:
 
 - the host’s embed / CORS policy
-- CEF codecs on the client (install [GMod CEF Codec Fix](https://github.com/solsticegamestudios/GModCEFCodecFix))
+- CEF codecs on the client (install [GModPatchTool](https://github.com/solsticegamestudios/GModPatchTool))
 - network access from players’ clients
 
 Some services require the x86-64 branch of Garry’s Mod.
@@ -53,6 +53,6 @@ Keep CLIENT / SERVER responsibilities clear: metadata fetch may run where the se
 ## Playback stack
 
 Theater HTML is driven by the configured `cinema_url` host and the gamemode’s theater panel code.  
-Clients need a working Chromium embed (prefer x86-64 GMod + CEF Codec Fix for wider format support).
+Clients need a working Chromium embed (prefer x86-64 GMod + GModPatchTool for wider format support).
 
 The default `cinema_url` points to the project’s hosted player pages. Only change it if you host your own copy of the HTML/JS assets.

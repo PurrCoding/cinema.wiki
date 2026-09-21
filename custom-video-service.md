@@ -163,7 +163,7 @@ That is enough for a working VOD service.
 | `Name` | string | `"Base"` | Display name |
 | `IsTimed` | bool | `true` | Supports seeking / has finite duration |
 | `IsCacheable` | bool | `true` | Allowed in `cinema_history` |
-| `NeedsCodecFix` | bool | `false` | Requires GMod CEF Codec Fix |
+| `NeedsCodecFix` | bool | `false` | Requires GModPatchTool |
 | `ExtentedVideoInfo` | bool | `false` | `GetVideoInfo` receives full video object |
 | `TheaterType` | flag | `THEATER_NONE` | Restrict to certain theater types |
 | `NeedsExtraChecks` | bool | `false` | Custom request-button logic via JS |
@@ -348,7 +348,7 @@ Your file is picked up automatically as long as it is named `sh_something.lua` i
 5. Test seek / pause / volume if `IsTimed = true`.
 6. Test a live URL if you registered a live variant.
 7. Check console for JavaScript errors (`cinema_html_filter 1` helps).
-8. Verify `NeedsCodecFix` behaviour with and without GMod CEF Codec Fix.
+8. Verify `NeedsCodecFix` behaviour with and without GModPatchTool.
 
 ---
 

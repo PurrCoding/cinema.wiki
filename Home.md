@@ -43,7 +43,7 @@ Synchronized multiplayer video streaming on in-game theater screens for Garry's 
 1. Install the gamemode (Workshop or copy `cinema_modded` into `garrysmod/gamemodes/`).
 2. Use a supported map (`theater*`, `cinema*`, or any map with theater entities + location data).
 3. Set gamemode to `cinema_modded`.
-4. For best HTML/video support install [GMod CEF Codec Fix](https://github.com/solsticegamestudios/GModCEFCodecFix) and prefer the **x86-64** branch of Garry's Mod.
+4. For best HTML/video support install [GModPatchTool](https://github.com/solsticegamestudios/GModPatchTool) and prefer the **x86-64** branch of Garry's Mod.
 
 See [Installation](installation) for details.
 

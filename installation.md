@@ -6,7 +6,7 @@
 - A map with Cinema support:
   - Built-in style maps: `theater*`, `cinema*`
   - Or any map that includes theater entities **and** a location definition (see [Creating Custom Maps](creating-custom-maps))
-- **Optional but highly recommended:** [GMod CEF Codec Fix](https://github.com/solsticegamestudios/GModCEFCodecFix) for broader video codec support (H.264, etc.)
+- **Optional but highly recommended:** [GModPatchTool](https://github.com/solsticegamestudios/GModPatchTool) for broader video codec support (H.264, etc.)
 
 > **Conflict warning**  
 > This gamemode **conflicts** with the original PixelTail “Cinema” addon and any forks/re-uploads of it.  
@@ -66,7 +66,7 @@ The rent module auto-detects a provider. You can force one with the ConVar `cine
 5. If the screen stays black / no media:
    - Confirm you are **not** running the original Cinema addon.
    - Confirm the map has location + theater data.
-   - Confirm CEF Codec Fix + x86-64 branch if using advanced codecs.
+   - Confirm GModPatchTool + x86-64 branch if using advanced codecs.
    - Try `cinema_refresh` in console.
 
 ---
@@ -78,7 +78,7 @@ The rent module auto-detects a provider. You can force one with the ConVar `cine
 | Missing textures / menus | Old Cinema still subscribed | Unsubscribe original Cinema, restart GMod |
 | Doors / screens do nothing | Running Sandbox instead of the gamemode | `gamemode cinema_modded` then changelevel |
 | “Map unsupported” message | Missing location Lua for the map | Add a map file under `gamemode/maps/` (see [Creating Custom Maps](creating-custom-maps)) |
-| Black screen / no video | Missing codecs or wrong CEF | Install GMod CEF Codec Fix, use x86-64 branch |
+| Black screen / no video | Missing codecs or wrong CEF | Install GModPatchTool, use x86-64 branch |
 | History / DB errors | First run or permissions | Let the gamemode create its SQLite tables; check server write permissions |
 
 ---

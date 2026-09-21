@@ -8,7 +8,7 @@ Most options are **ConVars**. Flags such as `FCVAR_ARCHIVE` mean the value is sa
 
 | ConVar | Default | Description |
 |--------|---------|-------------|
-| `cinema_queue_mode` | `1` | `1` = players may vote videos up/down · `2` = play in request order (chronological) |
+| `cinema_queue_mode` | `1` | `1` = upvote only · `2` = chronological (request order) · `3` = up and down voting (not supported) |
 | `cinema_skip_ratio` | `0.66` | Fraction of players in the theater required to voteskip (0–1) |
 | `cinema_video_duration_max` | `10800` | Maximum video length in **public** theaters (seconds). Private theaters are not limited by this. |
 | `cinema_allow_reset` | `0` | If `1`, reset the theater when all players leave |

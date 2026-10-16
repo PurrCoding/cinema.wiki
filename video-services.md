@@ -16,7 +16,6 @@ Each service implements URL matching and metadata extraction (title, duration, e
 |---------|-------|
 | YouTube | Primary VOD provider |
 | Twitch | Streams / VODs (subject to Twitch embed rules) |
-| TikTok | Short-form URLs |
 | SoundCloud | Audio tracks |
 | Dailymotion | VOD |
 | Rumble | VOD |

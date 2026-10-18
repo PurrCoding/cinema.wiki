@@ -24,7 +24,6 @@ Each service implements URL matching and metadata extraction (title, duration, e
 | VK / OK | Regional hosts |
 | Internet Archive (`ia`) | archive.org media |
 | Google Drive / MEGA | File links where embedding is possible |
-| Jellyfin | Self-hosted media server integration |
 | URL / URL protocol | Generic fallback for direct or protocol links |
 
 Availability depends on:

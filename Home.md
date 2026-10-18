@@ -53,7 +53,7 @@ See [Installation](installation) for details.
 
 - Synchronized playback across all players in a theater
 - Public & private theaters with queue, vote-skip, seek, pause
-- Wide range of video/stream services (YouTube, Twitch, SoundCloud, Bilibili, Jellyfin, …)
+- Wide range of video/stream services (YouTube, Twitch, SoundCloud, Bilibili, …)
 - Video history with search and pagination
 - Per-player volume, mute-on-alt-tab, hide players
 - Optional PointShop rent system for private theaters

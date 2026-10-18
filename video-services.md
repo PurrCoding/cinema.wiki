@@ -10,7 +10,7 @@ Each service implements URL matching and metadata extraction (title, duration, e
 
 ---
 
-## Built-in services
+## Built-in services (For reference only; subject to change)
 
 | Service | Notes |
 |---------|-------|

@@ -319,7 +319,6 @@ exTheater.controllerReady();
 | `sh_youtube.lua` | Client crawler, pause offset, hash parameters |
 | `sh_url.lua` | Direct HTML5 / image / audio fallback |
 | `sh_bilibili*.lua` | Multi-part IDs, several related services |
-| `sh_jellyfin.lua` | Self-hosted media server |
 | `sh_soundcloud.lua` | Audio-only + extended video info |
 
 Always start from `sh_dailymotion.lua` or the skeleton above unless you need crawler complexity.
